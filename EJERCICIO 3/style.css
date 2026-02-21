@@ -1,0 +1,23 @@
+section{ 
+height:100vh; 
+width: 100%; 
+background-position:center; 
+background-repeat: no-repeat; 
+background-size: cover; 
+} 
+
+.image-1 { 
+background-image: url("img/image-1.jpeg") 
+}
+
+.image-2 { 
+background-image: url("img/image-2.jpeg"); 
+}
+
+.image-3 { 
+background-image: url("img/image-3.webp"); 
+}
+
+.image-4 { 
+background-image: url("img/image-4.webp"); 
+}
